@@ -1,0 +1,861 @@
+[
+    {
+        "id": "dirty-black-russian",
+        "name": "Dirty Black Russian",
+        "category": "classics",
+        "quote": "If Russian roulette was a drink.",
+        "keywords": [
+            "Warm",
+            "Classy",
+            "Burning"
+        ],
+        "glass": "Highball or Tumbler",
+        "ingredients": [
+            {
+                "name": "Vodka",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Kahlúa",
+                "ml": 30,
+                "abv": 16
+            },
+            {
+                "name": "Topped with coke.",
+                "ml": null,
+                "abv": 0,
+                "display": "Topped with coke.",
+                "unit": "top-up"
+            }
+        ],
+        "standardDrinks": 1.33,
+        "method": "Build in glass over ice, stir and serve",
+        "credit": "A variation of the Black Russian, traditionally attributed to Gustave Tops, Brussels, Belgium, 1949.",
+        "original": false
+    },
+    {
+        "id": "tommys-margarita",
+        "name": "Tommy’s Margarita",
+        "category": "classics",
+        "quote": "Less is more.",
+        "keywords": [
+            "Fresh",
+            "Sour",
+            "Agave-forward"
+        ],
+        "glass": "Lowball",
+        "ingredients": [
+            {
+                "name": "Tequila",
+                "ml": 60,
+                "abv": 40
+            },
+            {
+                "name": "Lime Juice",
+                "ml": 30,
+                "abv": 0
+            },
+            {
+                "name": "Agave Syrup",
+                "ml": 30,
+                "abv": 0
+            }
+        ],
+        "standardDrinks": 1.89,
+        "method": "Shake all ingredients well and strain into lowball over ice. Garnish with half salt rim and lime wedge.",
+        "credit": "Created by Julio Bermejo, Tommy's Mexican Restaurant, San Francisco, circa 1990.",
+        "original": false,
+        "notes": [
+            "On the rocks"
+        ]
+    },
+    {
+        "id": "espresso-martini",
+        "name": "Espresso Martini",
+        "category": "classics",
+        "quote": "Wake me up and fuck me up",
+        "keywords": [
+            "Rich",
+            "Bold",
+            "Bittersweet"
+        ],
+        "glass": "Coupe or Martini",
+        "ingredients": [
+            {
+                "name": "Vodka",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Kahlúa",
+                "ml": 30,
+                "abv": 16
+            },
+            {
+                "name": "Espresso",
+                "ml": 45,
+                "abv": 0
+            },
+            {
+                "name": "Simple Syrup",
+                "ml": 15,
+                "abv": 0
+            }
+        ],
+        "standardDrinks": 1.33,
+        "method": "Wet shake hard and double strain into a coupe. Garnish with 3 coffee beans",
+        "credit": "Created by Dick Bradsell, Soho Brasserie, London, England, circa 1983.",
+        "original": false
+    },
+    {
+        "id": "french-martini",
+        "name": "French Martini",
+        "category": "classics",
+        "quote": "A little elegance never hurt anyone.",
+        "keywords": [
+            "Fruity",
+            "Silky",
+            "Classy"
+        ],
+        "glass": "Coupe or Martini",
+        "ingredients": [
+            {
+                "name": "Vodka",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Chambord",
+                "ml": 30,
+                "abv": 16.5
+            },
+            {
+                "name": "Pineapple Juice",
+                "ml": 90,
+                "abv": 0
+            }
+        ],
+        "standardDrinks": 1.34,
+        "method": "Wet shake hard and double strain into a coupe. Garnish with bitters drops",
+        "credit": "Popularised by Keith McNally, Balthazar, New York, USA, during the 1990s.",
+        "original": false
+    },
+    {
+        "id": "amaretto-sour",
+        "name": "Amaretto Sour",
+        "category": "classics",
+        "quote": "Sweet intentions, sour consequences.",
+        "keywords": [
+            "Nutty",
+            "Sweet",
+            "Sour",
+            "Silky"
+        ],
+        "glass": "Lowball",
+        "ingredients": [
+            {
+                "name": "Disaronno",
+                "ml": 60,
+                "abv": 28
+            },
+            {
+                "name": "Lemon",
+                "ml": 30,
+                "abv": 0
+            },
+            {
+                "name": "Bitters",
+                "ml": null,
+                "abv": null,
+                "display": "4 Dashes of bitters",
+                "unit": "dash",
+                "quantity": 4
+            }
+        ],
+        "standardDrinks": 1.33,
+        "method": "Wet shake hard and double strain into a lowball",
+        "credit": "Originating in the United States during the 1970s. Original creator unknown.",
+        "original": false
+    },
+    {
+        "id": "old-fashioned",
+        "name": "Old Fashioned",
+        "category": "classics",
+        "quote": "Some things never grow outdated.",
+        "keywords": [
+            "Old",
+            "Smoky",
+            "Bourbon-forward"
+        ],
+        "glass": "Lowball",
+        "ingredients": [
+            {
+                "name": "Bourbon or Rye Whisky",
+                "ml": 60,
+                "abv": 40
+            },
+            {
+                "name": "Simple Syrup",
+                "ml": 5,
+                "abv": 0,
+                "mlMax": 10.0
+            },
+            {
+                "name": "Bitters",
+                "ml": null,
+                "abv": null,
+                "display": "2-3 Dashes of bitters",
+                "unit": "dash",
+                "quantity": 2,
+                "quantityMax": 3
+            }
+        ],
+        "standardDrinks": 1.89,
+        "method": "Pour simple syrup into glass and dash bitters onto the sugar, pour bourbon, add a large ice cube and stir",
+        "credit": "Originating in the United States during the 19th century, based on the cocktail formula documented in 1806. Original creator unknown.",
+        "original": false
+    },
+    {
+        "id": "tropicola",
+        "name": "Tropicola",
+        "category": "fancy",
+        "quote": "A processed vacation",
+        "keywords": [
+            "Sweet",
+            "Sour",
+            "Soft"
+        ],
+        "glass": "Lowball",
+        "ingredients": [
+            {
+                "name": "Malibu",
+                "ml": 15,
+                "abv": 21
+            },
+            {
+                "name": "Lime Juice",
+                "ml": 15,
+                "abv": 0
+            },
+            {
+                "name": "Gin",
+                "ml": 15,
+                "abv": 40
+            },
+            {
+                "name": "Aperol",
+                "ml": 30,
+                "abv": 11
+            },
+            {
+                "name": "Topped with coke",
+                "ml": null,
+                "abv": 0,
+                "display": "Topped with coke",
+                "unit": "top-up"
+            }
+        ],
+        "standardDrinks": 0.98,
+        "method": "Mix liquor in a shaker, pour into a lowball, top with cola and serve.",
+        "credit": "An original creation by Elys1um. November, 2024",
+        "original": null
+    },
+    {
+        "id": "bubblegum-sweetheart",
+        "name": "Bubblegum Sweetheart",
+        "category": "fancy",
+        "quote": "I’m the girl you’d die for",
+        "keywords": [
+            "Sweet",
+            "Soft",
+            "Girly"
+        ],
+        "glass": "Coupe",
+        "ingredients": [
+            {
+                "name": "Malibu",
+                "ml": 30,
+                "abv": 21
+            },
+            {
+                "name": "Vodka",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Bubblegum Syrup",
+                "ml": 45,
+                "abv": 0
+            },
+            {
+                "name": "Strawberry Syrup",
+                "ml": 45,
+                "abv": 0
+            },
+            {
+                "name": "Foamer",
+                "ml": 30,
+                "abv": 0
+            }
+        ],
+        "standardDrinks": 1.44,
+        "method": "Add ingredients to a shaker, dry shake, then wet shake and double strain into a martini or coupe, garnish with a wave of Hubba Bubba.",
+        "credit": "An original creation by Elys1um. August, 2025",
+        "original": null
+    },
+    {
+        "id": "melon-lemon-tang",
+        "name": "Melon Lemon Tang",
+        "category": "fancy",
+        "quote": "Starts sweet, finishes sour",
+        "keywords": [
+            "Sweet",
+            "Sour",
+            "Tangy"
+        ],
+        "glass": "Coupe or Lowball",
+        "ingredients": [
+            {
+                "name": "Midori",
+                "ml": 60,
+                "abv": 20
+            },
+            {
+                "name": "St-Germain",
+                "ml": 15,
+                "abv": 20
+            },
+            {
+                "name": "lemon",
+                "ml": 45,
+                "abv": 0
+            }
+        ],
+        "standardDrinks": 1.18,
+        "method": "Add ingredients to a shaker, wet shake and double strain into a lowball or coupe, garnish with lemon.",
+        "credit": "An original creation by Elys1um. September, 2025",
+        "original": null
+    },
+    {
+        "id": "midnight-breeze",
+        "name": "Midnight Breeze",
+        "category": "rocks",
+        "quote": "Tastes as if you took a walk at night and drank the air.",
+        "keywords": [
+            "Sweet",
+            "Refreshing",
+            "soft. On the rocks"
+        ],
+        "glass": "Highball/Tumbler",
+        "ingredients": [
+            {
+                "name": "Apple Schnapps",
+                "ml": 30,
+                "abv": null
+            },
+            {
+                "name": "Malibu",
+                "ml": 15,
+                "abv": 21
+            },
+            {
+                "name": "Jim Beam",
+                "ml": 15,
+                "abv": 40
+            },
+            {
+                "name": "Topped with coke",
+                "ml": null,
+                "abv": 0,
+                "display": "Topped with coke",
+                "unit": "top-up"
+            }
+        ],
+        "standardDrinks": 1.2,
+        "method": "Build, top with coke on the rocks.",
+        "credit": "An original creation by Elys1um. July, 2024",
+        "original": null
+    },
+    {
+        "id": "ocean-current",
+        "name": "Ocean Current",
+        "category": "rocks",
+        "quote": "Get lost under the waves",
+        "keywords": [
+            "Sweet",
+            "Stylish",
+            "Fancy"
+        ],
+        "glass": "Lowball",
+        "ingredients": [
+            {
+                "name": "Chambord",
+                "ml": 15,
+                "abv": 16.5,
+                "group": "Deep Sea",
+                "groupColor": "#9178cf"
+            },
+            {
+                "name": "Lime",
+                "ml": 15,
+                "abv": 0,
+                "group": "Deep Sea"
+            },
+            {
+                "name": "White Rum",
+                "ml": 15,
+                "abv": 40,
+                "group": "Deep Sea"
+            },
+            {
+                "name": "Blue Curaçao",
+                "ml": 15,
+                "abv": null,
+                "group": "Surface Waves",
+                "groupColor": "#64c8ed"
+            },
+            {
+                "name": "Lemon",
+                "ml": 15,
+                "abv": 0,
+                "group": "Surface Waves"
+            },
+            {
+                "name": "White Rum",
+                "ml": 15,
+                "abv": 40,
+                "group": "Surface Waves"
+            },
+            {
+                "name": "Foamer",
+                "ml": 15,
+                "abv": 0,
+                "group": "Seafoam",
+                "groupColor": "#e1f4ed"
+            },
+            {
+                "name": "Pinch of lustre dust",
+                "ml": null,
+                "abv": 0,
+                "display": "Pinch of lustre dust",
+                "group": "Seafoam",
+                "unit": "pinch"
+            }
+        ],
+        "standardDrinks": 1.32,
+        "method": "Shake all 3 tins, Pour the deep sea over ice. Layer the surface waves on top of the deep blue. Layer a small amount of soda water or cold water on top, Layer the seafoam on top. Serve with lime wedge",
+        "credit": "An original creation by Elys1um. May, 2026",
+        "original": null
+    },
+    {
+        "id": "david-martinez-cyber-punk",
+        "name": "David Martinez (Cyberpunk)",
+        "category": "rocks",
+        "quote": "Aim High and go out with a bang",
+        "keywords": [
+            "Burning",
+            "Promo",
+            "Strong. On the rocks"
+        ],
+        "glass": "Lowball",
+        "ingredients": [
+            {
+                "name": "Blue Cacao",
+                "ml": 15,
+                "abv": null
+            },
+            {
+                "name": "Tequila",
+                "ml": 15,
+                "abv": 40
+            },
+            {
+                "name": "Bacardi",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Lemon Juice",
+                "ml": 10,
+                "abv": 0
+            },
+            {
+                "name": "Sprite",
+                "ml": 45,
+                "abv": 0
+            }
+        ],
+        "standardDrinks": 1.6,
+        "method": "Mix liquor in a shaker, pour into a lowball with 2 ice cubes and Sprite and serve. (Optional lemon peel garnish)",
+        "credit": "An original creation by Elys1um, inspired by David Martinez, Cyberpunk: Edgerunners. June, 2025",
+        "original": null,
+        "reviewNotes": [
+            "Confirm whether Blue Cacao means Blue Curaçao."
+        ]
+    },
+    {
+        "id": "jaegers-brew-tarkov",
+        "name": "Jaeger's Brew (Tarkov)",
+        "category": "rocks",
+        "quote": "Kill 5 Scavs while drunk.",
+        "keywords": [
+            "Strong",
+            "Strong",
+            "Strong"
+        ],
+        "glass": "Middy",
+        "ingredients": [
+            {
+                "name": "White Rum",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Spiced Rum",
+                "ml": 30,
+                "abv": null
+            },
+            {
+                "name": "Lemon Juice",
+                "ml": 15,
+                "abv": 0
+            },
+            {
+                "name": "Topped with Hot Rod (Blue V) \\*Contains lots of **caffeine**\\*",
+                "ml": null,
+                "abv": 0,
+                "display": "Topped with Hot Rod (Blue V) Contains lots of caffeine",
+                "unit": "top-up"
+            }
+        ],
+        "standardDrinks": 1.83,
+        "method": "Pour into glass, serve on the rocks and don’t get (Head/Eyes)",
+        "credit": "An original creation by Elys1um, inspired by Tarkov. December, 2026",
+        "original": null
+    },
+    {
+        "id": "demon-twins-re-zero",
+        "name": "Demon Twins (Re:Zero)",
+        "category": "shots",
+        "quote": "Oni maids from another world",
+        "keywords": [
+            "Sweet",
+            "Bitter",
+            "Strong"
+        ],
+        "glass": "2 Shot glasses",
+        "ingredients": [
+            {
+                "name": "Blue Curaçao",
+                "ml": 7.5,
+                "abv": null,
+                "group": "Shot 1 Rem",
+                "groupColor": "#83a5df"
+            },
+            {
+                "name": "Malibu",
+                "ml": 7.5,
+                "abv": 21,
+                "group": "Shot 1 Rem"
+            },
+            {
+                "name": "Lychee Schnapps",
+                "ml": 7.5,
+                "abv": null,
+                "group": "Shot 1 Rem"
+            },
+            {
+                "name": "Simple Syrup",
+                "ml": 7.5,
+                "abv": 0,
+                "group": "Shot 1 Rem"
+            },
+            {
+                "name": "Gin",
+                "ml": 15,
+                "abv": 40,
+                "group": "Shot 2 Ram",
+                "groupColor": "#ed91ae"
+            },
+            {
+                "name": "Grenadine",
+                "ml": 10,
+                "abv": 0,
+                "group": "Shot 2 Ram"
+            },
+            {
+                "name": "Lemon Juice",
+                "ml": 5,
+                "abv": 0,
+                "group": "Shot 2 Ram"
+            },
+            {
+                "name": "Bitters",
+                "ml": null,
+                "abv": null,
+                "display": "Splash Bitters",
+                "group": "Shot 2 Ram",
+                "unit": "splash"
+            }
+        ],
+        "standardDrinks": 0.83,
+        "method": "Pour into 2 separate shot glasses. And serve both Rem and Ram.",
+        "credit": "An original creation by Elys1um, inspired by Rem and Ram from Re:Zero. April, 2025",
+        "original": null,
+        "reviewNotes": [
+            "Confirm whether Blue Cacao means Blue Curaçao."
+        ]
+    },
+    {
+        "id": "obdolbos-tarkov",
+        "name": "Obdolbos (Tarkov)",
+        "category": "shots",
+        "quote": "An experimental concoction developed by Sanitar. Side effects may include: Headaches, tremors, nausea, dizziness and loss of consciousness.",
+        "keywords": [
+            "Herbal",
+            "Earthy",
+            "Strong"
+        ],
+        "glass": "Shot glass",
+        "ingredients": [
+            {
+                "name": "Vodka",
+                "ml": 7.5,
+                "abv": 40
+            },
+            {
+                "name": "Gin",
+                "ml": 7.5,
+                "abv": 40
+            },
+            {
+                "name": "Tequila",
+                "ml": 7.5,
+                "abv": 40
+            },
+            {
+                "name": "Lemon Juice",
+                "ml": 7.5,
+                "abv": 0
+            }
+        ],
+        "standardDrinks": 0.83,
+        "method": "Shake and strain into shot glass",
+        "credit": "An original creation by Elys1um, inspired by Tarkov. December, 2026",
+        "original": null
+    },
+    {
+        "id": "cobalt-velvet-va11-hall-a",
+        "name": "Cobalt Velvet (VA-11 Hall-A)",
+        "category": "jill",
+        "quote": "It's like champagne served on a cup that had a bit of cola left.",
+        "keywords": [
+            "Bubbly",
+            "Classy",
+            "Burning. On the rocks"
+        ],
+        "glass": "Large Goblet or Snifter (failing that, tumbler)",
+        "ingredients": [
+            {
+                "name": "Blue Curaçao",
+                "ml": 15,
+                "abv": null
+            },
+            {
+                "name": "Gin",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Vodka",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Bitter citrus soda.",
+                "ml": null,
+                "abv": 0,
+                "display": "Bitter citrus soda.",
+                "unit": "top-up"
+            }
+        ],
+        "standardDrinks": 2.13,
+        "method": "Add liquor and shake. Strain into glass and add ice. Top with citrus soda.",
+        "credit": "Originally featured in VA-11 Hall-A. Adapted into a real-world cocktail by Greg Titian (How to Drink).",
+        "original": false,
+        "sourceUrl": "https://www.youtube.com/watch?v=GGDUbPfyAPE&t=235s"
+    },
+    {
+        "id": "piano-man-va11-hall-a",
+        "name": "Piano Man (VA-11 Hall-A)",
+        "category": "jill",
+        "quote": "This drink does not represent the opinions of the Bar Pianists Union or its associates.",
+        "keywords": [
+            "Sour",
+            "Promo",
+            "Strong. On the rocks"
+        ],
+        "glass": "Flute",
+        "ingredients": [
+            {
+                "name": "Malibu",
+                "ml": 30,
+                "abv": 21
+            },
+            {
+                "name": "Apple Schnapps",
+                "ml": 15,
+                "abv": null
+            },
+            {
+                "name": "Blue Curaçao",
+                "ml": 15,
+                "abv": null
+            },
+            {
+                "name": "Lime",
+                "ml": 15,
+                "abv": 0
+            },
+            {
+                "name": "Topped with soda",
+                "ml": null,
+                "abv": 0,
+                "display": "Topped with soda",
+                "unit": "top-up"
+            }
+        ],
+        "standardDrinks": 0.97,
+        "method": "Mix in a shaker, Double strain, pour into flute and serve.",
+        "credit": "An original creation by Elys1um, inspired by VA-11 Hall-A. June, 2025",
+        "original": false
+    },
+    {
+        "id": "bad-touch-va11-hall-a",
+        "name": "Bad Touch (VA-11 Hall-A)",
+        "category": "jill",
+        "quote": "We're nothing but mammals after all.",
+        "keywords": [
+            "Sour",
+            "Classy",
+            "Vintage"
+        ],
+        "glass": "Lowball",
+        "ingredients": [
+            {
+                "name": "Disaronno",
+                "ml": 30,
+                "abv": 28
+            },
+            {
+                "name": "Vodka",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Midori",
+                "ml": 30,
+                "abv": 20
+            },
+            {
+                "name": "Lime Juice",
+                "ml": 30,
+                "abv": 0
+            }
+        ],
+        "standardDrinks": 2.08,
+        "method": "Add ingredients to shaker, wet shake, Pour into glass, serve on the rocks, garnish with lime slice.",
+        "credit": "An original creation by Elys1um, inspired by VA-11 Hall-A. April, 2025",
+        "original": false
+    },
+    {
+        "id": "wip",
+        "name": "WIP",
+        "category": "construction",
+        "quote": "A processed vacation",
+        "keywords": [
+            "Sweet",
+            "Sour",
+            "Soft"
+        ],
+        "glass": "Cocktail",
+        "ingredients": [
+            {
+                "name": "St-Germain",
+                "ml": 15,
+                "abv": 20
+            },
+            {
+                "name": "Midori",
+                "ml": 15,
+                "abv": 20
+            },
+            {
+                "name": "Lychee",
+                "ml": 30,
+                "abv": null
+            },
+            {
+                "name": "Pineapple",
+                "ml": 60,
+                "abv": 0
+            },
+            {
+                "name": "Shot of sprite",
+                "ml": null,
+                "abv": 0,
+                "display": "Shot of sprite",
+                "unit": "shot",
+                "quantity": 1
+            }
+        ],
+        "standardDrinks": 0.72,
+        "method": "Mix in a shaker, pour into a lowball and serve.",
+        "credit": null,
+        "original": null,
+        "status": "wip",
+        "reviewNotes": [
+            "Confirm whether Lychee is juice, syrup or liqueur."
+        ]
+    },
+    {
+        "id": "floor-sleeper",
+        "name": "Floor Sleeper",
+        "category": "construction",
+        "quote": "It tucks you in",
+        "keywords": [
+            "Rich",
+            "Boozy",
+            "Sharp"
+        ],
+        "glass": "Lowball",
+        "ingredients": [
+            {
+                "name": "Kahlúa",
+                "ml": 30,
+                "abv": 16
+            },
+            {
+                "name": "Jim Beam",
+                "ml": 30,
+                "abv": 40
+            },
+            {
+                "name": "Disaronno",
+                "ml": 15,
+                "abv": 28
+            },
+            {
+                "name": "Lime Juice",
+                "ml": 15,
+                "abv": 0
+            }
+        ],
+        "standardDrinks": 2.1,
+        "method": "Wet shake, double strain into a lowball on the rocks, top with cola. Don't bother garnishing, I know why you’re drinking this one.",
+        "credit": null,
+        "original": null,
+        "status": "wip"
+    }
+]
