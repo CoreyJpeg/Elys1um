@@ -857,5 +857,57 @@
         "credit": null,
         "original": null,
         "status": "wip"
-    }
+    },
+    {
+    "id": "blue-ice-tarkov",
+    "name": "Blue Ice (Tarkov)",
+    "category": "fancy",
+    "bodacious": true,
+    "quote": "An experimental substance of unknown origin.",
+    "keywords": [
+        "Sour",
+        "Fruity",
+        "Shimmering",
+        "Stylish"
+    ],
+    "glass": "Coupe",
+    "ingredients": [
+        {
+            "name": "Russian Vodka",
+            "ml": 30,
+            "abv": 40
+        },
+        {
+            "name": "Blue Curaçao",
+            "ml": 15,
+            "abv": 20
+        },
+        {
+            "name": "Peach Liqueur",
+            "ml": 15,
+            "abv": 20
+        },
+        {
+            "name": "Lemon Juice",
+            "ml": 15,
+            "abv": 0
+        },
+        {
+            "name": "Simple Syrup",
+            "ml": 5,
+            "abv": 0
+        },
+        {
+            "name": "Edible Lustre Dust",
+            "ml": null,
+            "abv": 0,
+            "display": "Pinch of edible lustre dust",
+            "unit": "pinch"
+        }
+    ],
+    "standardDrinks": 1.42,
+    "method": "Wet shake all ingredients and double strain into a coupe. Gently swirl to reveal the shimmer.",
+    "credit": "An original creation by Elys1um, inspired by Tarkov. December, 2026",
+    "original": true
+}
 ]
