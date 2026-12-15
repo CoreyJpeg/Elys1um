@@ -909,5 +909,39 @@
     "method": "Wet shake all ingredients and double strain into a coupe. Gently swirl to reveal the shimmer.",
     "credit": "An original creation by Elys1um, inspired by Tarkov. December, 2026",
     "original": true
+},
+    {
+    "id": "hells-liquor-drunken-goddess-reflux",
+    "name": "Hells Liquor (Drunken Goddess Reflux)",
+    "category": "shots",
+    "bodacious": false,
+    "quote": "DARLING <escape><</escape>3..",
+    "keywords": [
+        "Raspberry",
+        "Strong",
+        "Fruity"
+    ],
+    "glass": "Shot Glass",
+    "ingredients": [
+        {
+            "name": "Raspberry Satabvodka (Vodka)",
+            "ml": 15,
+            "abv": 40
+        },
+        {
+            "name": "Mammotreau (Cointreau)",
+            "ml": 15,
+            "abv": 40
+        },
+        {
+            "name": "Raspberry Syrup",
+            "ml": 5,
+            "abv": 0
+        }
+    ],
+    "standardDrinks": 0.95,
+    "method": "Add all ingredients to a shot glass and stir.",
+    "credit": "An original creation by Elys1um, inspired by Drunken Goddess Reflux. December, 2026",
+    "original": true
 }
 ]
