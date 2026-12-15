@@ -915,7 +915,7 @@
     "name": "Hells Liquor (Drunken Goddess Reflux)",
     "category": "shots",
     "bodacious": false,
-    "quote": "DARLING <escape><</escape>3..",
+    "quote": "DARLING <escape><</escape>3.",
     "keywords": [
         "Raspberry",
         "Strong",
@@ -924,7 +924,7 @@
     "glass": "Shot Glass",
     "ingredients": [
         {
-            "name": "Raspberry Satabvodka (Vodka)",
+            "name": "Raspberry Satavodka (Vodka)",
             "ml": 15,
             "abv": 40
         },
